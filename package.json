@@ -1,0 +1,14 @@
+{
+  "name": "gemma-project",
+  "private": true,
+  "version": "0.0.0",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "scripts": {
+    "backend": "cd backend && py -3 -m uvicorn app.main:app --reload --host localhost --port 8000",
+    "frontend": "cd frontend && npm run dev -- --host localhost --port 5185 --strictPort",
+    "setup": "npm install && cd frontend && npm install",
+    "dev": "concurrently --names backend,frontend --colors \"cd backend && py -3 -m uvicorn app.main:app --reload --host localhost --port 8000\" \"cd frontend && npm run dev -- --host localhost --port 5185 --strictPort\""
+  }
+}

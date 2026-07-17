@@ -1,0 +1,32 @@
+Supplier,Item,Defect Type,Return Quantity,Complaint Severity,Replacement Cost
+SUP001,Steel Sheet,Scratch,8,Medium,279.88
+SUP001,Steel Sheet,Warp,10,Medium,145.78
+SUP001,Steel Sheet,Crack,10,Medium,274.73
+SUP001,Steel Sheet,Warp,10,Medium,121.57
+SUP001,Steel Sheet,Crack,10,High,235.32
+SUP001,Steel Sheet,Scratch,10,High,121.14
+SUP002,Copper Wire,Warp,5,High,205.82
+SUP002,Copper Wire,Crack,5,High,196.89
+SUP002,Copper Wire,Warp,8,High,166.03
+SUP002,Copper Wire,Scratch,8,Medium,112.76
+SUP003,PVC Resin,Crack,8,High,135.93
+SUP003,PVC Resin,Scratch,10,Medium,190.93
+SUP004,Solvent,Scratch,8,High,248.78
+SUP004,Solvent,Scratch,5,High,240.72
+SUP004,Solvent,Crack,8,High,259.88
+SUP004,Solvent,Scratch,10,Medium,194.52
+SUP004,Solvent,Crack,5,Medium,175.16
+SUP005,Carton Box,Scratch,10,High,174.33
+SUP006,Gear Motor,Scratch,10,Medium,217.74
+SUP006,Gear Motor,Scratch,5,Medium,170.04
+SUP006,Gear Motor,Warp,10,High,256.45
+SUP006,Gear Motor,Warp,8,Medium,248.61
+SUP006,Gear Motor,Crack,8,Medium,115.96
+SUP007,Hex Bolt,Scratch,10,Medium,216.96
+SUP007,Hex Bolt,Crack,8,High,234.03
+SUP007,Hex Bolt,Warp,10,Medium,154.26
+SUP009,Polyester Fabric,Crack,10,Medium,268.19
+SUP009,Polyester Fabric,Crack,8,Medium,250.84
+SUP009,Polyester Fabric,Crack,10,Medium,270.44
+SUP010,Rubber Seal,Warp,10,High,288.89
+SUP010,Rubber Seal,Warp,5,Medium,206.38

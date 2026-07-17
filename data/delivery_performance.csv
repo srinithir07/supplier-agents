@@ -1,0 +1,11 @@
+Supplier,Total Deliveries,On-Time Deliveries,Late Deliveries,Average Delay,Average Lead Time
+SUP001,18,10,8,2.9,9
+SUP002,18,6,12,2.6,18
+SUP003,18,5,13,3.2,18
+SUP004,18,4,14,2.5,13
+SUP005,18,4,14,3.0,8
+SUP006,18,7,11,2.5,19
+SUP007,18,6,12,2.8,19
+SUP008,18,6,12,2.7,19
+SUP009,18,5,13,2.5,23
+SUP010,18,7,11,2.4,18

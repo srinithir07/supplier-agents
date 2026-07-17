@@ -1,0 +1,11 @@
+Supplier ID,Supplier Name,Company Name,Contact Details,City,Country,Product Categories,Preferred Supplier Flag,Standard Lead Time,Minimum Order Quantity
+SUP001,Artemis,Artemis Industries,artemis@example.com,Mumbai,India,Metals,False,9,50
+SUP002,Bridgewater,Bridgewater Industries,bridgewater@example.com,Pune,India,Electronics,False,18,100
+SUP003,Cresta,Cresta Industries,cresta@example.com,Delhi,India,Plastics,True,18,50
+SUP004,Dynamo,Dynamo Industries,dynamo@example.com,Bengaluru,India,Chemicals,False,13,50
+SUP005,Eureka,Eureka Industries,eureka@example.com,Chennai,India,Packaging,False,8,200
+SUP006,Falcon,Falcon Industries,falcon@example.com,Kolkata,India,Machinery,True,19,50
+SUP007,Galaxy,Galaxy Industries,galaxy@example.com,Ahmedabad,India,Hardware,True,19,200
+SUP008,Horizon,Horizon Industries,horizon@example.com,Hyderabad,India,Fasteners,False,19,50
+SUP009,Ionix,Ionix Industries,ionix@example.com,Surat,India,Textiles,False,23,200
+SUP010,Jupiter,Jupiter Industries,jupiter@example.com,Vadodara,India,Rubber,True,18,100
